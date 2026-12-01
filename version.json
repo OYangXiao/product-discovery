@@ -1,0 +1,10 @@
+{
+  "id": "product-discovery",
+  "name": "Product Discovery",
+  "version": "0.1.0",
+  "description": "产品战略、调研、复盘、优化与真人验证",
+  "entry": "SKILL.md",
+  "schemaVersion": 1,
+  "releasedAt": "2026-12-01T09:54:29.656829+00:00",
+  "contentSha256": "8b810c68e0e7cd2c93b707f6fd40a4232543519e7afdd30e5a0436c0a1687cc9"
+}
